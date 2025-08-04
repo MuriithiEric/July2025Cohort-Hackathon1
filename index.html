@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kelsey Soi - Aspiring Software Engineer | IT Student passionate about web development and cybersecurity">
+    <meta name="keywords" content="Kelsey Soi, software engineer, portfolio, information technology, web development, programming">
+    <title>Kelsey Soi - Developer Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #2d3748;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: rgba(235, 238, 240, 0.95);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        nav {
+            padding: 1rem 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #4a5568;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #667eea;
+        }
+
+        /* Main Content */
+        main {
+            margin-top: 80px;
+        }
+
+        section {
+            padding: 4rem 0;
+            margin-bottom: 2rem;
+        }
+
+        .hero {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 4rem 2rem;
+            text-align: center;
+            color: white;
+            margin: 2rem 0;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .content-section {
+            background: white;
+            border-radius: 15px;
+            padding: 3rem;
+            margin: 2rem 0;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: #2d3748;
+            text-align: center;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #4a5568;
+        }
+
+        /* Skills */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .skill-badge {
+            background: linear-gradient(135deg, #866ab1, hsl(276, 52%, 36%));
+            color: white;
+            padding: 0.8rem 1rem;
+            border-radius: 25px;
+            text-align: center;
+            font-weight: 500;
+            transition: transform 0.3s ease;
+        }
+
+        .skill-badge:hover {
+            transform: translateY(-3px);
+        }
+
+        /* Education */
+        .education-card {
+            background: #f7fafc;
+            padding: 2rem;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+
+        .cv-download {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: 1rem;
+            transition: background=0.3s ease;
+        }
+
+        .cv-download:hover {
+            background: #5a67d8;
+        }
+
+        /* Interests */
+        .interests-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .interest-item {
+            background: #f7fafc;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .interest-item:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Projects */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .project-card {
+            background: #f7fafc;
+            padding: 2rem;
+            border-radius: 15px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .project-status {
+            display: inline-block;
+            background: #f6ad55;
+            color: white;
+            padding: 0.4rem 1rem;
+            border-radius: 15px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-top: 1rem;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: #4a5568;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #e2e8f0;
+            border-radius: 5px;
+            font-family: inherit;
+            transition: border-color 0.3s ease;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 4rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .content-section {
+                padding: 2rem 1rem;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 15px;
+            }
+
+            .hero {
+                padding: 2rem 1rem;
+            }
+
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#interests">Interests</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <section class="hero">
+                <h1>Kelsey Soi</h1>
+                <p>Aspiring Software Engineer passionate about creating secure and innovative software solutions that make a difference in the world</p>
+            </section>
+
+            <section id="about" class="content-section">
+                <h2>About Me</h2>
+                <p>Hello! I'm Kelsey Soi, an IT student with a passion for building robust and secure software solutions. I love the challenge of solving complex problems through code and am constantly exploring new technologies to expand my skillset. My goal is to become a software engineer who creates meaningful, secure applications that make a positive impact on people's lives. When I'm not coding, you'll find me learning about cybersecurity practices, contributing to tech communities, or exploring the latest developments in software engineering. I believe in writing clean, efficient code and building systems that users can trust.</p>
+            </section>
+
+            <section id="skills" class="content-section">
+                <h2>Programming Languages</h2>
+                <div class="skills-grid">
+                    <div class="skill-badge">HTML5</div>
+                    <div class="skill-badge">CSS3</div>
+                    <div class="skill-badge">JavaScript</div>
+                    <div class="skill-badge">SQL</div>
+                </div>
+            </section>
+
+            <section id="education" class="content-section">
+                <h2>Educational Background</h2>
+                <div class="education-card">
+                    <h3>Bachelor of Science in Information Technology</h3>
+                    <p><strong>Dedan Kimathi University of Technology</strong></p>
+                    <p>Expected Graduation: 2028</p>
+                    <p>Relevant Coursework: Software Engineering, Database Systems, Web Development, Network Security, System Analysis & Design</p>
+                    <a href="resume.pdf" class="cv-download" download>Download CV</a>
+                </div>
+            </section>
+
+            <section id="interests" class="content-section">
+                <h2>Professional & Tech Interests</h2>
+                <div class="interests-list">
+                    <div class="interest-item">
+                        <h3>Web Development</h3>
+                        <p>Building responsive, user-friendly websites with modern technologies and best practices</p>
+                    </div>
+                    <div class="interest-item">
+                        <h3>Cybersecurity</h3>
+                        <p>Exploring security protocols, ethical hacking, and building secure software systems to protect digital assets</p>
+                    </div>
+                    <div class="interest-item">
+                        <h3>Software Engineering</h3>
+                        <p>Learning software development methodologies, design patterns, and creating scalable applications</p>
+                    </div>
+                    <div class="interest-item">
+                        <h3>Database Management</h3>
+                        <p>Designing efficient database systems and optimizing data storage and retrieval processes</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" class="content-section">
+                <h2>Pending Projects</h2>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <h3>MamaConnect</h3>
+                        <p>A comprehensive platform connecting expecting mothers with healthcare providers, offering appointment scheduling, health tracking, and educational resources. Focused on improving maternal health outcomes through technology and community support.</p>
+                        <span class="project-status">In Development</span>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>AquaTrace</h3>
+                        <p>A water quality monitoring system that tracks and analyzes water parameters in real-time. Designed to help communities monitor their water sources and ensure safe drinking water through data-driven insights and alerts.</p>
+                        <span class="project-status">Planning Phase</span>
+                    </article>
+                </div>
+            </section>
+
+            <section id="contact" class="content-section">
+                <h2>Get In Touch</h2>
+                <form class="contact-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Say hi!" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Kelsey Soi .Building the future brick by brick!</p>
+        </div>
+    </footer>
+</body>
+</html>

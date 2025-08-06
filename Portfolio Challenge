@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Developer Portfolio</title>
+    <!-- Tailwind CSS CDN for easy styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Link to your custom CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-inter bg-gray-50 text-gray-800 antialiased">
+
+    <!-- Navigation Menu -->
+    <nav class="bg-white shadow-md p-4 sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-indigo-600 rounded-md p-2 hover:bg-indigo-50 transition-colors">My Portfolio</a>
+            <ul class="flex space-x-6">
+                <li><a href="#about" class="text-gray-700 hover:text-indigo-600 font-medium rounded-md p-2 hover:bg-gray-100 transition-colors">About Me</a></li>
+                <li><a href="#education" class="text-gray-700 hover:text-indigo-600 font-medium rounded-md p-2 hover:bg-gray-100 transition-colors">Education</a></li>
+                <li><a href="#interests" class="text-gray-700 hover:text-indigo-600 font-medium rounded-md p-2 hover:bg-gray-100 transition-colors">Interests</a></li>
+                <li><a href="#projects" class="text-gray-700 hover:text-indigo-600 font-medium rounded-md p-2 hover:bg-gray-100 transition-colors">Projects</a></li>
+                <li><a href="#contact" class="text-gray-700 hover:text-indigo-600 font-medium rounded-md p-2 hover:bg-gray-100 transition-colors">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container mx-auto p-6 md:p-8 lg:p-12">
+
+        <!-- About Me Section -->
+        <section id="about" class="bg-white p-8 rounded-xl shadow-lg mb-12 transform hover:scale-105 transition-transform duration-300">
+            <h2 class="text-4xl font-extrabold text-gray-900 mb-6 border-b-4 border-indigo-500 pb-2">📝 About Me</h2>
+            <div class="flex flex-col md:flex-row items-center md:space-x-8">
+                <div class="w-32 h-32 md:w-48 md:h-48 rounded-full overflow-hidden shadow-xl mb-6 md:mb-0 flex-shrink-0">
+                    <!-- Placeholder image for your profile picture -->
+                    <img src="https://placehold.co/192x192/E0E7FF/4F46E5?text=Your+Photo" alt="Your Profile Picture" class="w-full h-full object-cover">
+                </div>
+                <div>
+                    <p class="text-lg text-gray-700 leading-relaxed mb-4">
+                        Hi! I’m <span class="font-semibold text-indigo-600">Your Name</span>, a passionate web developer with a love for creating functional and beautiful web experiences. I thrive on solving complex problems and building intuitive user interfaces that make a real impact.
+                    </p>
+                    <p class="text-lg text-gray-700 leading-relaxed">
+                        My journey in web development is driven by a constant curiosity for new technologies and a commitment to writing clean, efficient, and maintainable code. I enjoy bringing ideas to life through thoughtful design and robust implementation.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Educational Background Section -->
+        <section id="education" class="bg-white p-8 rounded-xl shadow-lg mb-12 transform hover:scale-105 transition-transform duration-300">
+            <h2 class="text-4xl font-extrabold text-gray-900 mb-6 border-b-4 border-indigo-500 pb-2">🎓 Educational Background</h2>
+            <div class="text-lg text-gray-700 leading-relaxed">
+                <p class="mb-4">
+                    I hold a degree in <span class="font-semibold text-indigo-600">[I am currently a graduate of Ai career essentials at ALX]</span> from <span class="font-semibold text-indigo-600">[Your University, e.g., University of Technology]</span>. My studies provided me with a strong foundation in algorithms, data structures, and software engineering principles.
+                </p>
+                <p class="mb-6">
+                    During my time there, I focused on web technologies, object-oriented programming, and database management, which laid the groundwork for my passion in web development.
+                </p>
+                <a href="your_cv_link.pdf" download class="inline-block bg-indigo-600 text-white font-bold py-3 px-6 rounded-lg shadow-md hover:bg-indigo-700 transition-colors duration-300 transform hover:scale-105">
+                    Download My CV
+                </a>
+            </div>
+        </section>
+
+        <!-- Interests Section -->
+        <section id="interests" class="bg-white p-8 rounded-xl shadow-lg mb-12 transform hover:scale-105 transition-transform duration-300">
+            <h2 class="text-4xl font-extrabold text-gray-900 mb-6 border-b-4 border-indigo-500 pb-2">💡 Interests</h2>
+            <ul class="list-disc list-inside text-lg text-gray-700 leading-relaxed space-y-3">
+                <li>
+                    <span class="font-semibold text-indigo-600">Web Development:</span> Exploring modern frameworks like React and Vue.js, and delving into best practices for performance optimization and accessibility.
+                </li>
+                <li>
+                    <span class="font-semibold text-indigo-600">Tech Innovations:</span> Keeping up with emerging trends in artificial intelligence, blockchain, and the future of web technologies.
+                </li>
+                <li>
+                    <span class="font-semibold text-indigo-600">Problem Solving:</span> Enjoying the challenge of breaking down complex problems and devising elegant, efficient solutions through code.
+                </li>
+                <li>
+                    <span class="font-semibold text-indigo-600">Continuous Learning:</span> Always eager to learn new programming languages, tools, and paradigms to expand my skill set.
+                </li>
+            </ul>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="bg-white p-8 rounded-xl shadow-lg mb-12 transform hover:scale-105 transition-transform duration-300">
+            <h2 class="text-4xl font-extrabold text-gray-900 mb-6 border-b-4 border-indigo-500 pb-2">🛠️ Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 Card -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md border border-gray-200 hover:shadow-xl transition-shadow duration-300">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Project 1: Interactive To-Do List</h3>
+                    <img src="https://placehold.co/400x250/E0E7FF/4F46E5?text=Project+1+Image" alt="Project 1 Image" class="w-full h-40 object-cover rounded-md mb-4">
+                    <p class="text-gray-700 mb-4">
+                        A dynamic to-do list application built with vanilla JavaScript, allowing users to add, delete, and mark tasks as complete. Features include local storage persistence.
+                    </p>
+                    <p class="text-sm text-gray-600 mb-4">
+                        <span class="font-semibold">Technologies:</span> HTML, CSS, JavaScript (DOM Manipulation, Local Storage)
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="inline-block bg-indigo-500 text-white font-semibold py-2 px-4 rounded-md hover:bg-indigo-600 transition-colors">Live Demo</a>
+                        <a href="#" class="inline-block bg-gray-700 text-white font-semibold py-2 px-4 rounded-md hover:bg-gray-800 transition-colors">GitHub Repo</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 Card -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md border border-gray-200 hover:shadow-xl transition-shadow duration-300">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Project 2: Simple Calculator</h3>
+                    <img src="https://placehold.co/400x250/E0E7FF/4F46E5?text=Project+2+Image" alt="Project 2 Image" class="w-full h-40 object-cover rounded-md mb-4">
+                    <p class="text-gray-700 mb-4">
+                        A basic calculator application with arithmetic operations. Demonstrates event handling and basic UI updates using JavaScript.
+                    </p>
+                    <p class="text-sm text-gray-600 mb-4">
+                        <span class="font-semibold">Technologies:</span> HTML, CSS, JavaScript (Event Listeners)
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="inline-block bg-indigo-500 text-white font-semibold py-2 px-4 rounded-md hover:bg-indigo-600 transition-colors">Live Demo</a>
+                        <a href="#" class="inline-block bg-gray-700 text-white font-semibold py-2 px-4 rounded-md hover:bg-gray-800 transition-colors">GitHub Repo</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 Card (Add more as needed) -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md border border-gray-200 hover:shadow-xl transition-shadow duration-300">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Project 3: Landing Page Redesign</h3>
+                    <img src="https://placehold.co/400x250/E0E7FF/4F46E5?text=Project+3+Image" alt="Project 3 Image" class="w-full h-40 object-cover rounded-md mb-4">
+                    <p class="text-gray-700 mb-4">
+                        A responsive redesign of a fictional company's landing page, focusing on modern aesthetics and mobile-first design principles.
+                    </p>
+                    <p class="text-sm text-gray-600 mb-4">
+                        <span class="font-semibold">Technologies:</span> HTML, CSS (Flexbox, Grid, Media Queries)
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="inline-block bg-indigo-500 text-white font-semibold py-2 px-4 rounded-md hover:bg-indigo-600 transition-colors">Live Demo</a>
+                        <a href="#" class="inline-block bg-gray-700 text-white font-semibold py-2 px-4 rounded-md hover:bg-gray-800 transition-colors">GitHub Repo</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Me Section -->
+        <section id="contact" class="bg-white p-8 rounded-xl shadow-lg mb-12 transform hover:scale-105 transition-transform duration-300">
+            <h2 class="text-4xl font-extrabold text-gray-900 mb-6 border-b-4 border-indigo-500 pb-2">📬 Contact Me</h2>
+            <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                I'm always open to new opportunities, collaborations, or just a friendly chat! Feel free to reach out using the form below, or connect with me on social media.
+            </p>
+
+            <form class="space-y-6">
+                <div>
+                    <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                    <input type="text" id="name" name="name" class="mt-1 block w-full p-3 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm">
+                </div>
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                    <input type="email" id="email" name="email" class="mt-1 block w-full p-3 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm">
+                </div>
+                <div>
+                    <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                    <textarea id="message" name="message" rows="5" class="mt-1 block w-full p-3 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-indigo-600 text-white font-bold py-3 px-6 rounded-lg shadow-md hover:bg-indigo-700 transition-colors duration-300 transform hover:scale-105">
+                    Send Message
+                </button>
+            </form>
+
+            <div class="mt-8 text-center">
+                <p class="text-gray-600">Connect with me:</p>
+                <div class="flex justify-center space-x-6 mt-3">
+                    <!-- LinkedIn Icon -->
+                    <a href="#" class="text-gray-500 hover:text-indigo-600 transition-colors">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill-rule="evenodd" d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" clip-rule="evenodd" />
+                        </svg>
+                    </a>
+                    <!-- GitHub Icon -->
+                    <a href="#" class="text-gray-500 hover:text-indigo-600 transition-colors">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill-rule="evenodd" d="M12 0C5.372 0 0 5.372 0 12c0 5.303 3.438 9.799 8.205 11.385.6.11.82-.26.82-.577v-2.234c-3.338.725-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.089-.745.083-.729.083-.729 1.205.086 1.838 1.238 1.838 1.238 1.07 1.835 2.809 1.305 3.49.998.108-.775.419-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.382 1.235-3.22-.12-.3-.535-1.52.117-3.176 0 0 1.007-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.046.138 3.003.404 2.294-1.552 3.3-1.23 3.3-1.23.652 1.656.237 2.876.117 3.176.77.838 1.235 1.91 1.235 3.22 0 4.61-2.806 5.624-5.474 5.923.43.367.817 1.092.817 2.201v3.259c0 .319.217.694.825.577C20.562 21.799 24 17.303 24 12c0-6.628-5.372-12-12-12z" clip-rule="evenodd" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white p-6 text-center rounded-t-xl shadow-inner">
+        <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </footer>
+
+    <!-- Link to your JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
